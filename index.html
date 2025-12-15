@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Animal World - Home</title>
+
+    <style>
+      body {
+        background-image: url("styles/background.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        font-family: Arial;
+        font-weight: bold;
+      }
+
+      h1,
+      h2 {
+        text-align: center;
+      }
+
+      .menu {
+        text-align: center;
+        margin-bottom: 15px;
+      }
+
+      .center-text {
+        text-align: center;
+      }
+
+      .box {
+        background-color: rgba(255, 255, 255, 0.8);
+        padding: 100px;
+        margin: 15px;
+        border-radius: 10px;
+      }
+
+      .bottom-date {
+        text-align: right;
+        font-size: 22px;
+        margin-top: 30px;
+
+        padding: 10px;
+        width: fit-content;
+        float: right;
+        border-radius: 8px;
+      }
+    </style>
+  </head>
+
+  <body id="top">
+    <h1>Home</h1>
+
+    <div class="menu">
+      <a href="index.html">Home</a> | <a href="types.html">Animal Types</a> |
+      <a href="gallery.html">Gallery</a> | <a href="facts.html"> Facts</a> |
+      <a href="contact.html">Contact Us</a>
+    </div>
+
+    <div class="box">
+      <h1>Welcome to Animal World</h1>
+      <p class="center-text">
+        This website gives simple information about animals, their types, and
+        facts.
+      </p>
+    </div>
+
+    <div class="box">
+      <h3>What can you find here?</h3>
+      <ul>
+        <li>Different animal types</li>
+        <li>Animal picture gallery</li>
+        <li>facts about animals</li>
+      </ul>
+    </div>
+
+    <p class="bottom-date">Today's date: <strong id="date"></strong></p>
+
+    <a href="#top">Back to Top</a>
+
+    <script>
+      document.getElementById("date").innerHTML =
+        new Date().toLocaleDateString();
+    </script>
+  </body>
+</html>
